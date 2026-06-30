@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>VoiceInput</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.voiceinput.app</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleExecutable</key>
+    <string>VoiceInput</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>VoiceInput 需要访问麦克风来进行语音识别转录。</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>VoiceInput 使用语音识别来将您的语音转换为文字。</string>
+    <key>NSInputMonitoringUsageDescription</key>
+    <string>VoiceInput 需要监听 Fn 键来触发语音输入。</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>VoiceInput 需要发送事件来切换输入法。</string>
+</dict>
+</plist>
